@@ -1,0 +1,29 @@
+Modal 94958 urutan [1, 4, 5, 3, 2]
+Greedy ((41410, 49254, [1, 4, 5]), 5)
+DP ((60215, 90444, [1, 2, 5]), (2, 47479, 142442, 106997))
+B&B (60215, 90444, [1, 2, 5]) brute force (60215, 90444, [1, 2, 5])
+{'id': 1, 'parent': 0, 'path': '', 'c': 0, 'p': 0, 'ub': 68252, 'formula': '0 + 25960 + 9331 + 6119 + 45704×50534/86044', 'before': 0, 'status': 'ekspansi'}
+{'id': 2, 'parent': 1, 'path': '1', 'c': 27020, 'p': 25960, 'ub': 68252, 'formula': '25960 + 9331 + 6119 + 45704×50534/86044', 'before': 0, 'status': 'ekspansi'}
+{'id': 3, 'parent': 1, 'path': '0', 'c': 0, 'p': 0, 'ub': 58161, 'formula': '0 + 9331 + 6119 + 72724×50534/86044', 'before': 60215, 'status': 'batas'}
+{'id': 4, 'parent': 2, 'path': '11', 'c': 40448, 'p': 35291, 'ub': 68252, 'formula': '35291 + 6119 + 45704×50534/86044', 'before': 25960, 'status': 'ekspansi'}
+{'id': 5, 'parent': 2, 'path': '10', 'c': 27020, 'p': 25960, 'ub': 66807, 'formula': '25960 + 6119 + 59132×50534/86044', 'before': 41410, 'status': 'ekspansi'}
+{'id': 6, 'parent': 4, 'path': '111', 'c': 49254, 'p': 41410, 'ub': 68252, 'formula': '41410 + 45704×50534/86044', 'before': 35291, 'status': 'ekspansi'}
+{'id': 7, 'parent': 4, 'path': '110', 'c': 40448, 'p': 35291, 'ub': 67304, 'formula': '35291 + 54510×50534/86044', 'before': 41410, 'status': 'ekspansi'}
+{'id': 8, 'parent': 6, 'path': '1111', 'c': 135298, 'p': 91944, 'ub': None, 'formula': '—', 'before': 41410, 'status': 'biaya'}
+{'id': 9, 'parent': 6, 'path': '1110', 'c': 49254, 'p': 41410, 'ub': 64954, 'formula': '41410 + 45704×28136/54618', 'before': 41410, 'status': 'ekspansi'}
+{'id': 10, 'parent': 7, 'path': '1101', 'c': 126492, 'p': 85825, 'ub': None, 'formula': '—', 'before': 41410, 'status': 'biaya'}
+{'id': 11, 'parent': 7, 'path': '1100', 'c': 40448, 'p': 35291, 'ub': 63371, 'formula': '35291 + 54510×28136/54618', 'before': 41410, 'status': 'ekspansi'}
+{'id': 12, 'parent': 5, 'path': '101', 'c': 35826, 'p': 32079, 'ub': 66807, 'formula': '32079 + 59132×50534/86044', 'before': 41410, 'status': 'ekspansi'}
+{'id': 13, 'parent': 5, 'path': '100', 'c': 27020, 'p': 25960, 'ub': 65860, 'formula': '25960 + 67938×50534/86044', 'before': 41410, 'status': 'ekspansi'}
+{'id': 14, 'parent': 12, 'path': '1011', 'c': 121870, 'p': 82613, 'ub': None, 'formula': '—', 'before': 41410, 'status': 'biaya'}
+{'id': 15, 'parent': 12, 'path': '1010', 'c': 35826, 'p': 32079, 'ub': 60215, 'formula': '32079 + 28136', 'before': 41410, 'status': 'ekspansi'}
+{'id': 16, 'parent': 13, 'path': '1001', 'c': 113064, 'p': 76494, 'ub': None, 'formula': '—', 'before': 41410, 'status': 'biaya'}
+{'id': 17, 'parent': 13, 'path': '1000', 'c': 27020, 'p': 25960, 'ub': 54096, 'formula': '25960 + 28136', 'before': 60215, 'status': 'batas'}
+{'id': 18, 'parent': 9, 'path': '11101', 'c': 103872, 'p': 69546, 'ub': None, 'formula': '—', 'before': 41410, 'status': 'biaya'}
+{'id': 19, 'parent': 9, 'path': '11100', 'c': 49254, 'p': 41410, 'ub': 41410, 'formula': '41410', 'before': 41410, 'status': 'batas'}
+{'id': 20, 'parent': 11, 'path': '11001', 'c': 95066, 'p': 63427, 'ub': None, 'formula': '—', 'before': 41410, 'status': 'biaya'}
+{'id': 21, 'parent': 11, 'path': '11000', 'c': 40448, 'p': 35291, 'ub': 35291, 'formula': '35291', 'before': 41410, 'status': 'batas'}
+{'id': 22, 'parent': 15, 'path': '10101', 'c': 90444, 'p': 60215, 'ub': 60215, 'formula': '60215', 'before': 41410, 'status': 'daun'}
+{'id': 23, 'parent': 15, 'path': '10100', 'c': 35826, 'p': 32079, 'ub': 32079, 'formula': '32079', 'before': 41410, 'status': 'batas'}
+Agenda [(1, 0, [2, 3]), (2, 25960, [4, 5, 3]), (4, 35291, [6, 7, 5, 3]), (6, 41410, [7, 5, 9, 3]), (7, 41410, [5, 9, 11, 3]), (5, 41410, [12, 13, 9, 11, 3]), (12, 41410, [13, 9, 11, 15, 3]), (13, 41410, [9, 11, 15, 3, 17]), (9, 41410, [11, 15, 3, 17]), (11, 41410, [15, 3, 17]), (15, 41410, [22, 3, 17]), (22, 60215, [3, 17]), (3, 60215, [17]), (17, 60215, [])]
+PASS optimum dan batas atas, termasuk 150 instansi tambahan
